@@ -25,7 +25,7 @@ RUN rm -rf /usr/local/tomcat/webapps/ROOT
 COPY --from=build /app/target/*.war /usr/local/tomcat/webapps/ROOT.war
 
 # Expose cổng 8080
-EXPOSE 6342
+EXPOSE 8080
 
 # Start Tomcat
 CMD ["catalina.sh", "run"]
